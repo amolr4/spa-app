@@ -1,0 +1,18 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Open with Live Server",
+      "type": "shell",
+      "command": "powershell",
+      "args": [
+        "-NoExit",
+        "-Command",
+        "Start-Process http://localhost:5500; npx live-server ."
+      ],
+      "problemMatcher": [],
+      "group": "build",
+      "detail": "Launches the SPA with live-server for local preview."
+    }
+  ]
+}

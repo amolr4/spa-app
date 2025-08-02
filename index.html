@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HTML Elements Showcase</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-content">
+      <h1><i class="fa-solid fa-cubes"></i> HTML Elements Showcase</h1>
+      <p class="subtitle">A visually rich reference for modern HTML components</p>
+    </div>
+  </header>
+  <main>
+    <div class="container">
+      <!-- Lists -->
+      <section id="lists" class="card">
+        <h2><i class="fa-solid fa-list"></i> Lists</h2>
+        <div class="badge">Unordered List</div>
+        <ul class="panel">
+          <li>Unordered item 1</li>
+          <li>Unordered item 2</li>
+          <li>Unordered item 3</li>
+        </ul>
+        <div class="badge">Ordered List</div>
+        <ol class="panel">
+          <li>Ordered item 1</li>
+          <li>Ordered item 2</li>
+          <li>Ordered item 3</li>
+        </ol>
+        <div class="badge">Description List</div>
+        <dl class="panel">
+          <dt>HTML</dt>
+          <dd>HyperText Markup Language</dd>
+          <dt>CSS</dt>
+          <dd>Cascading Style Sheets</dd>
+        </dl>
+      </section>
+      <!-- Tables -->
+      <section id="tables" class="card">
+        <h2><i class="fa-solid fa-table"></i> Tables</h2>
+        <table class="panel">
+          <caption>Sample Product Data</caption>
+          <thead>
+            <tr>
+              <th>Product</th>
+              <th>Price</th>
+              <th>Stock</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td data-label="Product">Widget A</td>
+              <td data-label="Price"><span class="badge badge-success">$10.00</span></td>
+              <td data-label="Stock">25</td>
+            </tr>
+            <tr>
+              <td data-label="Product">Widget B</td>
+              <td data-label="Price"><span class="badge badge-warning">$15.00</span></td>
+              <td data-label="Stock">8</td>
+            </tr>
+            <tr>
+              <td data-label="Product">Widget C</td>
+              <td data-label="Price"><span class="badge badge-info">$22.50</span></td>
+              <td data-label="Stock">14</td>
+            </tr>
+            <tr>
+              <td data-label="Product">Widget D</td>
+              <td data-label="Price"><span class="badge badge-success">$9.99</span></td>
+              <td data-label="Stock">50</td>
+            </tr>
+            <tr>
+              <td data-label="Product">Widget E</td>
+              <td data-label="Price"><span class="badge badge-warning">$18.75</span></td>
+              <td data-label="Stock">3</td>
+            </tr>
+          </tbody>
+          <tfoot>
+            <tr>
+              <td colspan="3">End of product list</td>
+            </tr>
+          </tfoot>
+        </table>
+      </section>
+      <!-- Forms -->
+      <section id="forms" class="card">
+        <h2><i class="fa-solid fa-pen-to-square"></i> Forms</h2>
+        <form class="panel">
+          <div class="form-group">
+            <label for="name"><i class="fa-solid fa-user"></i> Name:</label>
+            <input type="text" id="name" name="name" placeholder="Enter your name">
+          </div>
+          <div class="form-group">
+            <label for="email"><i class="fa-solid fa-envelope"></i> Email:</label>
+            <input type="email" id="email" name="email" placeholder="Enter your email">
+          </div>
+          <div class="form-group">
+            <label for="bio"><i class="fa-solid fa-comment"></i> Bio:</label>
+            <textarea id="bio" name="bio" rows="2" placeholder="Tell us about yourself"></textarea>
+          </div>
+          <div class="form-group">
+            <label for="role"><i class="fa-solid fa-user-tag"></i> Role:</label>
+            <select id="role" name="role">
+              <option value="student">Student</option>
+              <option value="developer">Developer</option>
+              <option value="designer">Designer</option>
+            </select>
+          </div>
+          <button type="submit" class="btn-primary"><i class="fa-solid fa-paper-plane"></i> Submit</button>
+        </form>
+      </section>
+      <!-- Media -->
+      <section id="media" class="card">
+        <h2><i class="fa-solid fa-photo-film"></i> Media</h2>
+        <div class="media-grid">
+          <div>
+            <video width="220" height="120" controls class="media-video">
+              <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+              Your browser does not support the video tag.
+            </video>
+          </div>
+          <div>
+            <audio controls class="media-audio">
+              <source src="https://www.w3schools.com/html/horse.mp3" type="audio/mpeg">
+              Your browser does not support the audio element.
+            </audio>
+          </div>
+        </div>
+      </section>
+      <!-- Semantic Containers -->
+      <section id="semantic" class="card semantic-card">
+        <h2><i class="fa-solid fa-layer-group"></i> Semantic Containers</h2>
+        <article class="panel semantic-article">
+          <h3><i class="fa-solid fa-newspaper"></i> Article: The Power of HTML5</h3>
+          <p><span class="semantic-lead">HTML5</span> brings new semantic elements that make your markup more meaningful and accessible. Use <code>&lt;article&gt;</code> for independent content, like this news snippet!</p>
+          <div class="semantic-meta">
+            <span class="semantic-author"><i class="fa-solid fa-user"></i> Jane Doe</span>
+            <span class="semantic-date"><i class="fa-solid fa-calendar"></i> Aug 2, 2025</span>
+          </div>
+        </article>
+        <aside class="panel aside-panel semantic-aside">
+          <h4><i class="fa-solid fa-lightbulb"></i> Aside: Did you know?</h4>
+          <p>Semantic tags help search engines and assistive tech understand your content. Try using <code>&lt;aside&gt;</code> for tips, callouts, or related links!</p>
+        </aside>
+        <nav class="panel nav-panel semantic-nav">
+          <h4><i class="fa-solid fa-compass"></i> Navigation</h4>
+          <ul class="semantic-nav-list">
+            <li><a href="#"><i class="fa-solid fa-house"></i> Home</a></li>
+            <li><a href="#"><i class="fa-solid fa-circle-info"></i> About</a></li>
+            <li><a href="#"><i class="fa-solid fa-envelope"></i> Contact</a></li>
+          </ul>
+        </nav>
+        <section class="panel semantic-section">
+          <h4><i class="fa-solid fa-layer-group"></i> Section: Grouped Content</h4>
+          <ul class="semantic-feature-list">
+            <li><i class="fa-solid fa-check"></i> Improves accessibility</li>
+            <li><i class="fa-solid fa-check"></i> Better SEO</li>
+            <li><i class="fa-solid fa-check"></i> Cleaner code</li>
+          </ul>
+        </section>
+      </section>
+      <!-- Interactive Elements -->
+      <section id="interactive" class="card">
+        <h2><i class="fa-solid fa-bolt"></i> Interactive Elements</h2>
+        <details class="panel">
+          <summary><i class="fa-solid fa-caret-right"></i> Click to expand details</summary>
+          <p>This is a details element. It can be expanded or collapsed by the user, now with smooth animation and color transitions for a modern, engaging experience.</p>
+        </details>
+        <dialog open class="panel dialog-panel">
+          <p>This is a dialog element (modal dialog).</p>
+          <button onclick="this.parentElement.close()" class="btn-secondary"><i class="fa-solid fa-xmark"></i> Close</button>
+        </dialog>
+      </section>
+    </div>
+  </main>
+  <footer>
+    <p>&copy; 2025 HTML Elements Showcase</p>
+  </footer>
+  <button id="backToTop" title="Back to Top"><i class="fa-solid fa-arrow-up"></i></button>
+  <script src="script.js"></script>
+</body>
+</html>
